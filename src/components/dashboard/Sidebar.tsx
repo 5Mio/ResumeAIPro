@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { FileText, Plus, Settings, LogOut, User, GraduationCap, Briefcase } from 'lucide-react';
+import { FileText, Plus, Settings, LogOut, User, GraduationCap, Briefcase, Store } from 'lucide-react';
 
 export default function Sidebar() {
     const pathname = usePathname();
@@ -11,12 +11,14 @@ export default function Sidebar() {
     const professionalNavigation = [
         { name: 'Meine Lebensläufe', href: '/dashboard', icon: FileText },
         { name: 'Neuer Lebenslauf', href: '/dashboard/editor/new', icon: Plus },
+        { name: 'Marketplace', href: '/dashboard/marketplace', icon: Store },
         { name: 'Einstellungen', href: '/dashboard/settings', icon: Settings },
     ];
 
     const studentNavigation = [
         { name: 'Schüler Dashboard', href: '/dashboard/student', icon: FileText },
         { name: 'Neuer Schüler-CV', href: '/dashboard/student/editor/new', icon: Plus },
+        { name: 'Marketplace', href: '/dashboard/marketplace', icon: Store },
         { name: 'Einstellungen', href: '/dashboard/settings', icon: Settings },
     ];
 
